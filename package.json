@@ -39,18 +39,18 @@
     "@shikijs/monaco": "4.6.0",
     "@shikijs/themes": "4.6.0",
     "@vercel/analytics": "^2.0.1",
-    "@vueuse/core": "15.0.0",
+    "@vueuse/core": "15.1.0",
     "apca-w3": "^0.1.9",
     "beautiful-mermaid": "1.1.3",
     "lucide-vue-next": "^1.0.0",
     "monaco-editor": "0.55.1",
-    "overlayscrollbars": "2.17.0",
+    "overlayscrollbars": "2.17.1",
     "pele": "1.13.0",
     "shiki": "4.6.0",
-    "vue": "3.6.0-rc.15"
+    "vue": "3.6.0-rc.16"
   },
   "devDependencies": {
-    "@kong-ui-public/monaco-editor": "0.27.11",
+    "@kong-ui-public/monaco-editor": "0.28.2",
     "@resvg/resvg-js": "2.6.2",
     "@tsconfig/node24": "^24.0.6",
     "@types/node": "^25.9.9",
@@ -59,13 +59,13 @@
     "@vue/tsconfig": "^0.9.1",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-oxlint": "1.94.0",
+    "eslint-plugin-oxlint": "1.95.0",
     "eslint-plugin-vue": "~10.12.1",
     "jiti": "^2.7.0",
     "lefthook": "2.2.2",
-    "npm-run-all2": "^9.0.4",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vite": "8.3.8",
@@ -74,5 +74,5 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.23.0"
 }
