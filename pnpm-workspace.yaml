@@ -14,9 +14,9 @@ minimumReleaseAgeExclude:
   - typescript-native-bridge@6.0.3-bridge.16.tsgo.7.0.2
 
 overrides:
-  '@vue/compiler-dom': '3.6.0-rc.19'
-  '@vue/shared': '3.6.0-rc.19'
-  typescript: 'npm:typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2'
+  '@vue/compiler-dom': '3.6.0-rc.20'
+  '@vue/shared': '3.6.0-rc.20'
+  typescript: 'npm:typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.0'
 
 peerDependencyRules:
   allowAny:
