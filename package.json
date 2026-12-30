@@ -33,11 +33,11 @@
     "format": "oxfmt --config .oxfmtrc.json src/"
   },
   "dependencies": {
-    "@shikijs/core": "4.7.0",
-    "@shikijs/engine-javascript": "4.7.0",
-    "@shikijs/langs": "4.7.0",
-    "@shikijs/monaco": "4.7.0",
-    "@shikijs/themes": "4.7.0",
+    "@shikijs/core": "4.8.2",
+    "@shikijs/engine-javascript": "4.8.2",
+    "@shikijs/langs": "4.8.2",
+    "@shikijs/monaco": "4.8.2",
+    "@shikijs/themes": "4.8.2",
     "@vercel/analytics": "^2.0.1",
     "@vueuse/core": "15.1.0",
     "apca-w3": "^0.1.9",
@@ -46,7 +46,7 @@
     "monaco-editor": "0.55.1",
     "overlayscrollbars": "2.17.1",
     "pele": "1.13.0",
-    "shiki": "4.7.0",
+    "shiki": "4.8.2",
     "vue": "3.6.0-rc.20"
   },
   "devDependencies": {
