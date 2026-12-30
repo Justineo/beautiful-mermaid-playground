@@ -4,16 +4,16 @@ export const UNOFFICIAL_THEME_TOKENS = {
   "ayu-light": {
     bg: "#fcfcfc",
     fg: "#5c6166",
-    line: "#cbd0d7",
+    line: "#ccd1d7",
     accent: "#f29718",
-    muted: "#cbd0d7",
+    muted: "#ccd1d7",
   },
   "ayu-dark": {
     bg: "#10141c",
     fg: "#bfbdb6",
-    line: "#404758",
+    line: "#41495a",
     accent: "#e6b450",
-    muted: "#404758",
+    muted: "#41495a",
   },
   "everforest-light": {
     bg: "#fdf6e3",
